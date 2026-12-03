@@ -1,7 +1,8 @@
 # Grounded Policy Learning for Computer Use Agents
 
 <p align="center">
-  <a href="https://yanghyeonseo.github.io/grounded-policy-learning"><img src="https://img.shields.io/badge/Project-Page-blue" alt="Project Page"></a>
+  <a href="https://yanghyeonseo.github.io/grounded-policy-learning"><img src="https://img.shields.io/badge/Project-Page-blue?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZXNtb2tlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48ZWxsaXBzZSBjeD0iMTIiIGN5PSIxMiIgcng9IjQuMiIgcnk9IjEwIi8%2BPHBhdGggZD0iTTIgMTJoMjAiLz48L3N2Zz4%3D" alt="Project Page"></a>
+  <a href="https://arxiv.org/abs/2612.04357"><img src="https://img.shields.io/badge/arXiv-2612.04357-b31b1b?logo=arxiv" alt="arXiv"></a>
   <a href="https://huggingface.co/datasets/yanghs1018/GPL-Data"><img src="https://img.shields.io/badge/Dataset-GPL--Data-ffd21e?logo=huggingface" alt="GPL-Data"></a>
   <a href="https://huggingface.co/datasets/yanghs1018/CUASense"><img src="https://img.shields.io/badge/Benchmark-CUASense-ffd21e?logo=huggingface" alt="CUASense"></a>
 </p>
@@ -68,3 +69,14 @@ The Qwen3.5 policy uses the agent of [Qwen3.5](https://huggingface.co/Qwen/Qwen3
 ## License
 
 The code is released under the [MIT License](LICENSE). The agent code that `setup_agents.py` downloads is not part of this repository and remains under the terms of its sources.
+
+## Citation
+
+```bibtex
+@article{yang2026gpl,
+  title={Grounded Policy Learning for Computer Use Agents},
+  author={Yang, Hyunseo and Jeon, Byungwoo and Baek, Jinheon and Shin, Jinwoo},
+  journal={arXiv preprint arXiv:2612.04357},
+  year={2026}
+}
+```
